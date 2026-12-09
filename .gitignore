@@ -1,0 +1,8 @@
+.env
+.env.*
+.vercel/
+node_modules/
+*.xlsx
+*.pdf
+*backup*.json
+documenta_o_t_cnica_e_metodol_gica_calistenia_web_app_pwa.md
