@@ -19,7 +19,12 @@ function notify(message) {
   noticeTimeout = setTimeout(() => document.querySelector('#notice').textContent = '',5500);
 }
 function commit(next) {
-  try { localStorage.setItem(storageKey,JSON.stringify(next)); state = next; return true; }
+  try {
+    localStorage.setItem(storageKey,JSON.stringify(next));
+    state = next;
+    window.dispatchEvent(new Event('corpo-forte-saved'));
+    return true;
+  }
   catch { notify('Não foi possível salvar neste dispositivo. Verifique o espaço disponível.'); return false; }
 }
 function options(items, selected) {

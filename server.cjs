@@ -4,7 +4,7 @@ const path = require('node:path');
 
 const files = new Map([
   ['/','text/html'], ['/index.html','text/html'], ['/app.js','text/javascript'],
-  ['/plano.js','text/javascript'], ['/sw.js','text/javascript'], ['/style.css','text/css'],
+  ['/plano.js','text/javascript'], ['/sw.js','text/javascript'], ['/style.css','text/css'], ['/sync.js','text/javascript'],
   ['/manifest.webmanifest','application/manifest+json'], ['/icons/icon-192.png','image/png'],
   ['/icons/icon-512.png','image/png']
 ]);

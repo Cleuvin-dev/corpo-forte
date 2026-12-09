@@ -1,5 +1,5 @@
-const cacheName = 'corpo-forte-v6';
-const paths = ['./','./index.html','./style.css','./plano.js','./app.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png'];
+const cacheName = 'corpo-forte-v7';
+const paths = ['./','./index.html','./style.css','./plano.js','./app.js','./sync.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png'];
 const urls = new Set(paths.map(path=>new URL(path,self.location.href).href));
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(paths)).then(()=>self.skipWaiting()));
